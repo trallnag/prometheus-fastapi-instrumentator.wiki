@@ -10,7 +10,9 @@ Release management is done with Release Please. The changelog and release notes 
 
 ### ✨ Highlights ✨
 
-<List of highlights with attributions.>
+- Changed license from MIT to ISC, which is just like MIT but shorter.
+- Migrated from Semantic Release to Release Please as release management tool.
+- Overall refactoring of project structure to match my (@trallnag) template Python repo.
 
 
 ```
