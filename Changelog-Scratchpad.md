@@ -15,7 +15,7 @@ Release management is done with Release Please. The changelog and release notes 
 - Changed license from MIT to ISC, which is just like MIT but shorter.
 - Migrated from Semantic Release to Release Please as release management tool.
 - Overall refactoring of project structure to match my (@trallnag) template Python repo.
-- Several documentation improvements ([#33](https://github.com/trallnag/prometheus-fastapi-instrumentator/pull/33)). Thanks to @jabertuhin.
+- Several documentation improvements ([#33](https://github.com/trallnag/prometheus-fastapi-instrumentator/pull/33)). Thanks to @jabertuhin, @frodrigo.
 
 
 ```
