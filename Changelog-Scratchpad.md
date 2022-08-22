@@ -10,6 +10,7 @@ Release management is done with Release Please. The changelog and release notes 
 
 ### ✨ Highlights ✨
 
+- Removed print statement polluting logs ([#157](https://github.com/trallnag/prometheus-fastapi-instrumentator/pull/157)). Thanks to all the people raising this issue and to @nikstuckenbrock for fixing it.
 - Changed license from MIT to ISC, which is just like MIT but shorter.
 - Migrated from Semantic Release to Release Please as release management tool.
 - Overall refactoring of project structure to match my (@trallnag) template Python repo.
