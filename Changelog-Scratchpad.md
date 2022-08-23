@@ -16,6 +16,6 @@ Release management is done with Release Please. The changelog and release notes 
 - Migrated from Semantic Release to Release Please as release management tool.
 - Overall refactoring of project structure to match my (@trallnag) template Python repo.
 - Several improvements to the documentation. Thanks to @jabertuhin, @frodrigo, and @murphp15.
-
+- Coding style improvements ([#155](https://github.com/trallnag/prometheus-fastapi-instrumentator/pull/155)). Replaced a few for loops with list comprehensions. Defaulting an argument to None instead of an empty list. Thanks to @yezz123.
 
 ```
